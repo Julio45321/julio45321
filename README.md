@@ -1,16 +1,67 @@
-## Hi there 👋
+# 👋 Hola, soy Julio César
 
-<!--
-**Julio45321/julio45321** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Desarrollador Full Stack
 
-Here are some ideas to get you started:
+Soy desarrollador Full Stack con experiencia en el desarrollo de aplicaciones web y móviles utilizando Angular, Ionic, TypeScript y Firebase.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Actualmente me encuentro buscando una oportunidad donde pueda seguir creciendo profesionalmente y aportar soluciones de calidad mediante el desarrollo de software.
+
+---
+
+## 🚀 Proyecto Destacado
+
+### AppAbarcaLab
+
+Sistema de gestión para laboratorio desarrollado con Ionic y Angular.
+
+Características principales:
+
+- Inicio de sesión
+- Gestión de pacientes
+- Más de 60 formularios
+- Firebase
+- CRUD completo
+- Responsive
+- Android
+- Web
+
+🌐 Portafolio
+
+https://portafoliojcr-pied.vercel.app
+
+---
+
+## 💻 Tecnologías
+
+- Angular
+- Ionic
+- TypeScript
+- JavaScript
+- HTML5
+- CSS3
+- Firebase
+- Git
+- GitHub
+
+---
+
+## 📚 Actualmente aprendiendo
+
+- Arquitectura Frontend
+- Optimización Web
+- UX/UI
+- Buenas prácticas de desarrollo
+
+---
+
+## 📫 Contacto
+
+📧 Tu correo
+
+💼 LinkedIn
+
+🌐 https://portafoliojcr-pied.vercel.app
+
+---
+
+Gracias por visitar mi perfil.
