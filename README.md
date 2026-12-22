@@ -4,10 +4,6 @@
 
 Soy desarrollador Full Stack con experiencia en el desarrollo de aplicaciones web y móviles utilizando Angular, Ionic, TypeScript y Firebase.
 
-Actualmente me encuentro buscando una oportunidad donde pueda seguir creciendo profesionalmente y aportar soluciones de calidad mediante el desarrollo de software.
-
----
-
 ## 🚀 Proyecto Destacado
 
 ### AppAbarcaLab
@@ -42,15 +38,6 @@ https://portafoliojcr-pied.vercel.app
 - Firebase
 - Git
 - GitHub
-
----
-
-## 📚 Actualmente aprendiendo
-
-- Arquitectura Frontend
-- Optimización Web
-- UX/UI
-- Buenas prácticas de desarrollo
 
 ---
 
